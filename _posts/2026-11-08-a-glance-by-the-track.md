@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A fleeting side profile"
-date: 2026-10-01
+date: 2026-9-30
 categories: thoughts
 lang: zh
 ---
