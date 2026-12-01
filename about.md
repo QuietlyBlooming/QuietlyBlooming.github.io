@@ -4,7 +4,9 @@ title: About
 permalink: /about/
 ---
 
-# A Little About This Space
+<p class="category-intro">
+A little about this space.
+</p>
 
 Welcome to Quietly Blooming!
 

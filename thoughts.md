@@ -16,7 +16,7 @@ Notes on life, personal reflections, and thoughts that come and go.
   {% for post in category_posts %}
     <li>
       <span class="post-meta">
-        {{ post.date | date: "%B %-d, %Y" }}
+        {{ post.date | date: "%b %-d, %Y" }}
       </span>
 
       <a class="post-link" href="{{ post.url | relative_url }}">
