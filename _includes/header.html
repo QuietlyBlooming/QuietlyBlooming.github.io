@@ -4,6 +4,14 @@
     {%- assign default_paths = site.pages | map: "path" -%}
     {%- assign page_paths = site.header_pages | default: default_paths -%}
     {%- assign current_url = page.url | default: "/" -%}
+
+    {%- comment -%} Which section is the reader in? {%- endcomment -%}
+    {%- assign current_section = "" -%}
+    {%- if current_url contains "/travel/" -%}{%- assign current_section = "travel" -%}{%- endif -%}
+    {%- if current_url contains "/thoughts/" -%}{%- assign current_section = "thoughts" -%}{%- endif -%}
+    {%- if current_url contains "/everyday/" -%}{%- assign current_section = "everyday" -%}{%- endif -%}
+    {%- if current_url contains "/about/" -%}{%- assign current_section = "about" -%}{%- endif -%}
+
     <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
 
     {%- if page_paths -%}
@@ -21,14 +29,8 @@
           {%- for path in page_paths -%}
             {%- assign my_page = site.pages | where: "path", path | first -%}
             {%- if my_page.title -%}
-              {%- assign is_active = false -%}
-              {%- assign page_root = my_page.url | append: "/" -%}
-              {%- if current_url == my_page.url -%}
-                {%- assign is_active = true -%}
-              {%- elsif page_root != "//" and current_url contains page_root -%}
-                {%- assign is_active = true -%}
-              {%- endif -%}
-              <a class="page-link{% if is_active %} is-active{% endif %}" href="{{ my_page.url | relative_url }}">{{ my_page.title | escape }}</a>
+              {%- assign link_section = my_page.url | remove: "/" -%}
+              <a class="page-link{% if current_section == link_section %} is-active{% endif %}" href="{{ my_page.url | relative_url }}">{{ my_page.title | escape }}</a>
             {%- endif -%}
           {%- endfor -%}
         </div>
