@@ -1,16 +1,17 @@
 (function () {
-  const helperUrl = new URL('photo-images.js', document.currentScript.src).href;
-  import(helperUrl).then(function (photosAPI) {
-  document.querySelectorAll('[data-cover-manifest]:not([data-initialized])').forEach(function (cover) {
-    cover.dataset.initialized = 'true';
-    photosAPI.loadAlbum(cover.dataset.coverManifest)
+  document.querySelectorAll('[data-cover-manifest]').forEach(function (cover) {
+    fetch(cover.dataset.coverManifest)
+      .then(function (response) {
+        if (!response.ok) throw new Error('Cover manifest unavailable');
+        return response.json();
+      })
       .then(function (photos) {
-        if (!photos.length) return;
+        if (!Array.isArray(photos) || typeof photos[0] !== 'string') return;
         const image = cover.querySelector('img');
+        image.addEventListener('error', function () { cover.hidden = true; });
+        image.src = cover.dataset.coverBase + encodeURIComponent(photos[0]);
         cover.hidden = false;
-        photosAPI.attachPreview(image, cover.dataset.coverBase, photos[0], function () { cover.hidden = true; });
       })
       .catch(function () { /* Keep the text entry usable if the album is unavailable. */ });
   });
-  }).catch(function () { /* The article links remain available. */ });
 })();
