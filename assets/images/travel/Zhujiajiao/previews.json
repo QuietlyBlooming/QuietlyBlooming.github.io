@@ -1,0 +1,200 @@
+{
+  "01.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/01.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/01.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "0444da0b7f32c3670abf781ddc6fd47a51d968c8ea1e254052cb2e0414b17b88",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "02.JPG": {
+    "width": 1988,
+    "height": 1326,
+    "variants": [
+      {
+        "file": "previews/02.JPG-800.webp",
+        "width": 800,
+        "height": 534
+      },
+      {
+        "file": "previews/02.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "f16340caac6fb34280ae3a3a13637f7349e63657a49b4735967a669950862643",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "03.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/03.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/03.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "9c2a2572d8cd6369062c96e787bafdfe97881dd4b8419caee8fb52414fed8592",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "04.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/04.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/04.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "a4e1524b7a1ceeda0ea81c65788230886fe03d4a6df41adc5f54784feae72b99",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "05.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/05.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/05.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "2aa866aec7753e5948908e7ea2a65b2a937bbacc52e456705e61e4d533b093bc",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "06.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/06.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/06.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "dd42693abdc9dc68a127829526a9968700e2d34d9f4ec04886035a319639e1aa",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "07.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/07.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/07.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "b713663424ac8de5965afaacfb6484b6a635aaa98f3c0c51e2ecb2e08ad4a2ff",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "08.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/08.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/08.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "ad185ef271f30502559a612129a3b08354f5c0793b81f312dc4efb3cd1b53460",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "09.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/09.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/09.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "edca8489a8aafa3a22ea7de24c0f26db939e6bf89525001f31ac97e8c306db58",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "10.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/10.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/10.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "d908b4ca781baee2dcbd18f4aa02e8cbc201cd0239390c6c9003af288bc27cf4",
+    "version": "webp-q90-800-1600-v1"
+  },
+  "11.JPG": {
+    "width": 2400,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "previews/11.JPG-800.webp",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "previews/11.JPG-1600.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ],
+    "source_sha256": "5da14936e3f6162884755d8ec11057fb92ce21c8b94826bed09e116db453010a",
+    "version": "webp-q90-800-1600-v1"
+  }
+}
