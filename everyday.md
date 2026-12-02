@@ -12,7 +12,7 @@ Little moments, ordinary days, and the beauty of everyday life.
 
 {% if category_posts and category_posts.size > 0 %}
 
-<ul class="post-list">
+<ul class="post-list post-list--illustrated">
   {% for post in category_posts %}
     <li>
       <span class="post-meta">
@@ -22,6 +22,8 @@ Little moments, ordinary days, and the beauty of everyday life.
       <a class="post-link" href="{{ post.url | relative_url }}">
         {{ post.title | escape }}
       </a>
+
+      {% include post-cover.html post=post %}
 
       <div class="post-excerpt">
         {{ post.excerpt | strip_html }}
@@ -37,3 +39,6 @@ A collection of little moments, coming soon.
 </p>
 
 {% endif %}
+
+
+<script src="{{ "/assets/js/post-covers.js" | relative_url }}" defer></script>

@@ -1,5 +1,7 @@
 ---
 layout: post
+gallery: Zhujiajiao
+gallery_folder: travel
 title: "Zhujiajiao Ancient Town"
 date: 2026-10-05
 categories: travel
@@ -12,3 +14,4 @@ A collection of photographs from my journey to Zhujiajiao.
 顺便拿上相机练练技术。
 
 {% include photo-gallery.html gallery="Zhujiajiao" %}
+

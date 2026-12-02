@@ -1,5 +1,7 @@
 ---
 layout: post
+gallery: Nanjing
+gallery_folder: travel
 title: "Nanjing."
 date: 2026-7-02
 categories: travel
@@ -16,3 +18,4 @@ A collection of photographs from my journey to Nanjing.
 {% include photo-gallery.html gallery="Nanjing" layout="portrait" %}
 
 唯一的小小遗憾，我的主要目的地——遇难同胞纪念馆没有抢到票。这座见证了太多沧桑的城市，或许我还会再回来
+

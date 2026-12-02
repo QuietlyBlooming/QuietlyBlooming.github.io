@@ -1,0 +1,9 @@
+{% if include.post.gallery %}
+  {% assign cover_base = '/assets/images/' | append: include.post.gallery_folder | append: '/' | append: include.post.gallery | append: '/' %}
+  <a class="post-cover" href="{{ include.post.url | relative_url }}"
+     aria-label="{{ include.post.title | escape }} — view photo journal"
+     data-cover-manifest="{{ cover_base | append: 'gallery.json' | relative_url }}"
+     data-cover-base="{{ cover_base | relative_url }}" hidden>
+    <img alt="" width="900" height="600" decoding="async">
+  </a>
+{% endif %}

@@ -35,5 +35,23 @@ layout: default
     {{ content }}
   </div>
 
+  {% if page.previous or page.next %}
+  <nav class="post-pagination" aria-label="Article navigation">
+    {% if page.previous %}
+    <a class="post-pagination-link" href="{{ page.previous.url | relative_url }}" rel="prev">
+      <span class="post-pagination-label">Previous post</span>
+      <span class="post-pagination-title">{{ page.previous.title | escape }}</span>
+    </a>
+    {% endif %}
+    {% if page.next %}
+    <a class="post-pagination-link post-pagination-next" href="{{ page.next.url | relative_url }}" rel="next">
+      <span class="post-pagination-label">Next post</span>
+      <span class="post-pagination-title">{{ page.next.title | escape }}</span>
+    </a>
+    {% endif %}
+  </nav>
+  {% endif %}
+
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
+

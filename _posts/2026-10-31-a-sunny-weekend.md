@@ -1,5 +1,7 @@
 ---
 layout: post
+gallery: Jiading
+gallery_folder: everyday
 title: "A Sunny Weekend"
 date: 2026-10-31
 categories: everyday
@@ -18,3 +20,4 @@ A collection of photographs from a sunny weekend.
 感谢我的同伴，这大概就是，“但少闲人如吾两人者耳”
 
 {% include photo-gallery.html gallery="Jiading" folder="everyday" %}
+

@@ -1,6 +1,7 @@
 {% assign gallery_folder = include.folder | default: 'travel' %}
 <div
   class="photo-gallery{% if include.layout == 'portrait' %} photo-gallery--portrait{% endif %}"
+  data-gallery-name="{{ include.gallery | escape }}"
   data-manifest="{{ '/assets/images/' | append: gallery_folder | append: '/' | append: include.gallery | append: '/gallery.json' | relative_url }}"
   data-image-base="{{ '/assets/images/' | append: gallery_folder | append: '/' | append: include.gallery | append: '/' | relative_url }}"
 >
@@ -8,114 +9,14 @@
 </div>
 
 <dialog class="photo-lightbox" aria-label="Enlarged photograph">
-  <button type="button" class="photo-lightbox-close" aria-label="Close photograph">
-    &times;
-  </button>
-  <img class="photo-lightbox-image" src="" alt="">
+  <button type="button" class="photo-lightbox-close" aria-label="Close photograph">&times;</button>
+  <img class="photo-lightbox-image" alt="">
+  <div class="photo-lightbox-controls">
+    <button type="button" class="photo-lightbox-prev">Previous</button>
+    <span class="photo-lightbox-count" aria-live="polite" aria-atomic="true"></span>
+    <button type="button" class="photo-lightbox-next">Next</button>
+  </div>
+  <p class="photo-lightbox-status" role="status"></p>
 </dialog>
+<script src="{{ '/assets/js/photo-gallery.js' | relative_url }}" defer></script>
 
-<script>
-(function () {
-  function setupGallery(gallery) {
-    gallery.dataset.initialized = "true";
-
-    const manifestUrl = gallery.dataset.manifest;
-    const imageBase = gallery.dataset.imageBase;
-    const lightbox = gallery.nextElementSibling;
-    const lightboxImage = lightbox
-      ? lightbox.querySelector(".photo-lightbox-image")
-      : null;
-
-    function openLightbox(image) {
-      if (!lightbox || !lightboxImage) {
-        return;
-      }
-
-      lightboxImage.src = image.currentSrc || image.src;
-      lightboxImage.alt = image.alt;
-      lightbox.showModal();
-    }
-
-    function closeLightbox() {
-      if (!lightbox || !lightbox.open) {
-        return;
-      }
-
-      lightbox.close();
-      lightboxImage.removeAttribute("src");
-    }
-
-    if (lightbox && !lightbox.dataset.initialized) {
-      lightbox.dataset.initialized = "true";
-
-      lightbox
-        .querySelector(".photo-lightbox-close")
-        .addEventListener("click", closeLightbox);
-
-      lightbox.addEventListener("click", function (event) {
-        if (event.target === lightbox) {
-          closeLightbox();
-        }
-      });
-    }
-
-    fetch(manifestUrl)
-      .then(function (response) {
-        if (!response.ok) {
-          throw new Error("Gallery list could not be loaded.");
-        }
-        return response.json();
-      })
-      .then(function (photos) {
-        gallery.innerHTML = "";
-
-        photos.forEach(function (filename, index) {
-          const figure = document.createElement("figure");
-          const button = document.createElement("button");
-          const image = document.createElement("img");
-
-          figure.className = "photo-gallery-item";
-          button.type = "button";
-          button.className = "photo-gallery-trigger";
-          button.setAttribute(
-            "aria-label",
-            "View photograph " + (index + 1) + " larger"
-          );
-
-          image.src = imageBase + encodeURIComponent(filename);
-          image.alt =
-            "Shangrao photograph " +
-            String(index + 1).padStart(2, "0");
-          image.loading = "lazy";
-          image.decoding = "async";
-
-          button.addEventListener("click", function () {
-            openLightbox(image);
-          });
-
-          button.appendChild(image);
-          figure.appendChild(button);
-          gallery.appendChild(figure);
-        });
-      })
-      .catch(function (error) {
-        gallery.innerHTML =
-          '<p class="gallery-error">Photographs could not be loaded.</p>';
-
-        console.error(error);
-      });
-  }
-
-  function init() {
-    document
-      .querySelectorAll(".photo-gallery:not([data-initialized])")
-      .forEach(setupGallery);
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
-})();
-</script>

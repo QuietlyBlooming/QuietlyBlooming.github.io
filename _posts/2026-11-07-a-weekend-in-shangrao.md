@@ -1,5 +1,7 @@
 ---
 layout: post
+gallery: Shangrao
+gallery_folder: travel
 title: "The Mid-Autumn-Festival in Shangrao."
 date: 2026-9-25
 categories: travel
@@ -12,3 +14,4 @@ A collection of photographs from my journey to Shangrao.
 时间安排，天气和心情都刚好。
 
 {% include photo-gallery.html gallery="Shangrao" %}
+
