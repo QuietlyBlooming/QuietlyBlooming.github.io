@@ -2,7 +2,7 @@
 layout: post
 gallery: Award
 gallery_folder: everyday
-title: "First Prize"
+title: "Prize"
 date: 2026-12-03
 categories: everyday
 ---
