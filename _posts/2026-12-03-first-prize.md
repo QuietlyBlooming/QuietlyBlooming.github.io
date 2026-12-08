@@ -9,7 +9,7 @@ categories: everyday
 
 Last month, I entered the school's botanical photography contest, expecting nothing of it. Then first prize came. 
 
-For someone who has been learning to see through a lens for barely two months, it still feels unbelievable.
+For someone who has been touching a camera for barely two months, it still feels unbelievable.
 
 {% include photo-gallery.html gallery="Award" folder="everyday" %}
 
