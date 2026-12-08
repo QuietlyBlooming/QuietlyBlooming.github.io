@@ -15,3 +15,5 @@ I'm Brion. This is a personal space for life, thoughts, and little moments in tr
 A place to slow down and reflect.
 
 Hope it can bring you a great day and a light heart.
+
+（希望它会给您带来好心情）
