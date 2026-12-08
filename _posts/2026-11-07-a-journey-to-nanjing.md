@@ -9,7 +9,7 @@ categories: travel
 
 A collection of photographs from my journey to Nanjing.
 
-跟朋友临时起意的旅行。从我们决定出发到坐上火车只有8小时的间隔。
+跟朋友临时起意的旅行。甚至从我们决定出发到坐上火车只有8小时的间隔。
 
 “一座南京城，半部民国史”
 
